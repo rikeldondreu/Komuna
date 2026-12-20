@@ -6,17 +6,18 @@ export default defineConfig({
   base: './',
   build: {
     target: 'es2020',
+    assetsDir: '',
     assetsInlineLimit: 0,
     chunkSizeWarningLimit: 1200,
     rollupOptions: {
       output: {
         // Stable file names so WordPress/Elementor can enqueue them without a manifest.
-        entryFileNames: 'assets/fenix-experience.js',
-        chunkFileNames: 'assets/[name].js',
+        entryFileNames: 'fenix-experience.js',
+        chunkFileNames: '[name].js',
         assetFileNames: (info) => {
           const n = info.names?.[0] || info.name || '';
-          if (n.endsWith('.css')) return 'assets/fenix-experience.css';
-          return 'assets/[name][extname]';
+          if (n.endsWith('.css')) return 'fenix-experience.css';
+          return '[name][extname]';
         },
       },
     },
