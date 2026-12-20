@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Fenix Contracting | Home Renovations, Built From the Ground Up</title>
+  <meta name="description" content="Fenix Contracting plans, frames, finishes and furnishes complete home renovations. Scroll through the anatomy of a renovation and request a free quote." />
+  <meta name="theme-color" content="#05080f" />
+  <link rel="canonical" href="https://www.fenixcontracting.ca/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Fenix Contracting | The Anatomy of a Home Renovation" />
+  <meta property="og:description" content="From blueprint to finished luxury interior. See how we build, then get a free quote." />
+  <meta property="og:url" content="https://www.fenixcontracting.ca/" />
+  <!-- TODO: add a 1200x630 share image, e.g. <meta property="og:image" content="https://www.fenixcontracting.ca/og-image.jpg" /> -->
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2305080f'/%3E%3Cpath d='M32 8c4 10 14 14 14 28a14 14 0 0 1-28 0c0-7 3-11 6-15 0 6 3 9 6 9-2-8 0-15 2-22z' fill='%23FFBD0D'/%3E%3C/svg%3E" />
+
+  <!-- Structured data. TODO: fill in the real phone, address and service area. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GeneralContractor",
+    "name": "Fenix Contracting",
+    "url": "https://www.fenixcontracting.ca/",
+    "description": "Full-service home renovation contractor: planning, framing, drywall, painting, flooring, kitchens and interior finishing.",
+    "areaServed": "TODO: city / region",
+    "telephone": "TODO: +1-000-000-0000",
+    "address": { "@type": "PostalAddress", "addressCountry": "CA" }
+  }
+  </script>
+</head>
+<body class="is-loading">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__mark">
+      <svg viewBox="0 0 64 64" width="56" height="56"><path class="loader__flame" d="M32 6c4 10 14 15 14 30a14 14 0 0 1-28 0c0-7 3-12 6-16 0 6 3 10 6 10-2-8 0-16 2-24z"/></svg>
+    </div>
+    <div class="loader__label">Drafting the blueprint</div>
+    <div class="loader__bar"><span id="loaderBar"></span></div>
+    <div class="loader__pct" id="loaderPct">0%</div>
+  </div>
+
+  <!-- Header -->
+  <header class="nav" id="nav">
+    <a class="nav__brand" href="#top" aria-label="Fenix Contracting — home">
+      <!-- PLACEHOLDER LOGO: replace this SVG with the official Fenix Contracting logo (SVG preferred). -->
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6c4 10 14 15 14 30a14 14 0 0 1-28 0c0-7 3-12 6-16 0 6 3 10 6 10-2-8 0-16 2-24z"/><path class="logo-mark__inner" d="M32 30c2 5 6 7 6 13a6 6 0 0 1-12 0c0-4 3-8 6-13z"/></svg>
+      <span class="nav__word">FENIX<small>CONTRACTING</small></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#quote">Contact</a>
+    </nav>
+    <a class="btn btn--gold btn--sm" href="#quote">Free Quote</a>
+  </header>
+
+  <main id="main">
+    <!-- ===== Pinned cinematic experience ===== -->
+    <section class="experience" id="top" aria-label="The anatomy of a home renovation">
+      <canvas class="webgl" id="webgl" aria-hidden="true"></canvas>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <!-- Stage copy: real, crawlable text. JS animates it in sync with the 3D build. -->
+      <div class="stages">
+        <article class="stage" data-stage="0">
+          <p class="stage__kicker"><span>01</span> The Blueprint</p>
+          <h1 class="stage__title">The anatomy of a <em>home renovation.</em></h1>
+          <p class="stage__body">Every great home starts as a precise plan. We measure, design and price every detail before a single board is cut.</p>
+        </article>
+        <article class="stage" data-stage="1">
+          <p class="stage__kicker"><span>02</span> Structure</p>
+          <h2 class="stage__title">Built on a frame <em>you can trust.</em></h2>
+          <p class="stage__body">Plates, studs, headers and joists, set square, level and to code. The part you never see is the part we obsess over.</p>
+        </article>
+        <article class="stage" data-stage="2">
+          <p class="stage__kicker"><span>03</span> Drywall</p>
+          <h2 class="stage__title">Walls that <em>take shape.</em></h2>
+          <p class="stage__body">Every panel is hung tight, taped and mudded to a seamless finish, ready for paint the first time.</p>
+        </article>
+        <article class="stage" data-stage="3">
+          <p class="stage__kicker"><span>04</span> Paint &amp; Flooring</p>
+          <h2 class="stage__title">Colour, texture <em>and the ground beneath you.</em></h2>
+          <p class="stage__body">Crisp cut lines, rich colour and wide-plank floors laid row by row, with trim that ties every transition together.</p>
+        </article>
+        <article class="stage" data-stage="4">
+          <p class="stage__kicker"><span>05</span> Kitchens &amp; Finishes</p>
+          <h2 class="stage__title">Crafted around <em>the way you live.</em></h2>
+          <p class="stage__body">Custom cabinetry, stone countertops, doors and hardware, fitted to the millimetre and built to last decades.</p>
+        </article>
+        <article class="stage" data-stage="5">
+          <p class="stage__kicker"><span>06</span> Atmosphere</p>
+          <h2 class="stage__title">Then, <em>the lights come on.</em></h2>
+          <p class="stage__body">Layered lighting, furniture and the final details that turn a renovation into a home.</p>
+        </article>
+        <article class="stage stage--final" data-stage="6">
+          <div class="final-logo" aria-hidden="true">
+            <svg class="logo-mark logo-mark--xl" viewBox="0 0 64 64"><path d="M32 6c4 10 14 15 14 30a14 14 0 0 1-28 0c0-7 3-12 6-16 0 6 3 10 6 10-2-8 0-16 2-24z"/><path class="logo-mark__inner" d="M32 30c2 5 6 7 6 13a6 6 0 0 1-12 0c0-4 3-8 6-13z"/></svg>
+          </div>
+          <p class="stage__kicker stage__kicker--center"><span>07</span> Fenix Contracting</p>
+          <h2 class="stage__title stage__title--center">From blueprint <em>to home.</em></h2>
+          <p class="stage__body stage__body--center">Tell us about your project. We'll walk the space with you and send a detailed, no-obligation estimate.</p>
+          <div class="stage__cta">
+            <a class="btn btn--gold" href="#quote">Get a Free Quote</a>
+            <a class="btn btn--ghost" href="#services">Explore our services</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- HUD -->
+      <div class="hud" aria-hidden="true">
+        <div class="hud__progress"><span id="hudBar"></span></div>
+        <ol class="hud__steps" id="hudSteps">
+          <li>Blueprint</li><li>Structure</li><li>Drywall</li><li>Finishes</li><li>Kitchen</li><li>Atmosphere</li><li>Reveal</li>
+        </ol>
+        <div class="hud__counter"><span id="hudNum">01</span> / 07</div>
+      </div>
+      <div class="scroll-hint" id="scrollHint" aria-hidden="true"><span></span>Scroll to build</div>
+    </section>
+
+    <!-- ===== Regular content (SEO + conversion) ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <p class="eyebrow">What we build</p>
+        <h2 class="section__title">One team, <em>every trade.</em></h2>
+        <!-- TODO: confirm this list matches the services Fenix Contracting actually offers. -->
+        <div class="cards">
+          <article class="card"><span class="card__num">01</span><h3>Full home renovations</h3><p>Complete interior transformations managed from design and permits to final walkthrough.</p></article>
+          <article class="card"><span class="card__num">02</span><h3>Kitchens</h3><p>Layouts, custom cabinetry, stone countertops, lighting and appliances, installed as one project.</p></article>
+          <article class="card"><span class="card__num">03</span><h3>Bathrooms</h3><p>Waterproofed showers, tile, vanities and fixtures, finished to a spa standard.</p></article>
+          <article class="card"><span class="card__num">04</span><h3>Basements</h3><p>Framing, insulation, drywall and finishing that turn unused space into living space.</p></article>
+          <article class="card"><span class="card__num">05</span><h3>Framing &amp; drywall</h3><p>Structural framing, hanging, taping and finishing for new walls and layout changes.</p></article>
+          <article class="card"><span class="card__num">06</span><h3>Paint &amp; flooring</h3><p>Interior painting, hardwood, laminate, vinyl plank and tile, with clean trim details.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="process">
+      <div class="container">
+        <p class="eyebrow">How it works</p>
+        <h2 class="section__title">A clear process, <em>start to finish.</em></h2>
+        <ol class="process">
+          <li><h3>Consultation</h3><p>We visit, listen and measure. You get honest advice on scope, budget and timing.</p></li>
+          <li><h3>Detailed estimate</h3><p>A written, itemized quote, with no vague allowances and no surprises later.</p></li>
+          <li><h3>Build</h3><p>A dedicated lead on site, a clean workspace and regular progress updates.</p></li>
+          <li><h3>Walkthrough</h3><p>We review every detail with you and don't close out until you're happy.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--quote" id="quote">
+      <div class="container quote">
+        <div class="quote__intro">
+          <p class="eyebrow">Free quote</p>
+          <h2 class="section__title">Let's build <em>something lasting.</em></h2>
+          <p>Tell us a little about your project and we'll get back to you within one business day.</p>
+          <!-- TODO: replace with the real contact details. -->
+          <ul class="quote__contact">
+            <li><span>Phone</span><a href="tel:+10000000000">(000) 000-0000</a></li>
+            <li><span>Email</span><a href="mailto:info@fenixcontracting.ca">info@fenixcontracting.ca</a></li>
+            <li><span>Area</span>Your service area</li>
+          </ul>
+        </div>
+        <!-- Posts to quote.php (Hostinger, PHP). In WordPress, replace this form with an Elementor Form widget. -->
+        <form class="quote__form" id="quoteForm" action="quote.php" method="post" novalidate>
+          <div class="field"><label for="q-name">Name</label><input id="q-name" name="name" autocomplete="name" required /></div>
+          <div class="field"><label for="q-email">Email</label><input id="q-email" name="email" type="email" autocomplete="email" required /></div>
+          <div class="field"><label for="q-phone">Phone</label><input id="q-phone" name="phone" type="tel" autocomplete="tel" /></div>
+          <div class="field"><label for="q-type">Project type</label>
+            <select id="q-type" name="type">
+              <option>Full home renovation</option><option>Kitchen</option><option>Bathroom</option><option>Basement</option><option>Other</option>
+            </select>
+          </div>
+          <div class="field field--full"><label for="q-msg">Project details</label><textarea id="q-msg" name="message" rows="4"></textarea></div>
+          <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button class="btn btn--gold field--full" type="submit">Request my free quote</button>
+          <p class="quote__status field--full" id="quoteStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© <span id="year">2026</span> Fenix Contracting. All rights reserved.</span>
+      <span class="footer__note">Renovations · Kitchens · Basements · Finishing</span>
+    </div>
+  </footer>
+
+  <noscript><style>.loader{display:none}.experience{height:auto}.stages .stage{position:relative;opacity:1;transform:none}</style></noscript>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
