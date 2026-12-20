@@ -56,7 +56,13 @@ form.addEventListener('submit', async (e) => {
     form.reset();
     status.textContent = "Thank you! We'll be in touch within one business day.";
   } catch {
-    status.textContent = 'Sorry, that did not send. Please call or email us directly.';
+    // Static hosting (e.g. GitHub Pages) has no PHP: hand the request to the visitor's email app instead.
+    const to = (document.querySelector('.quote__contact a[href^="mailto:"]')?.getAttribute('href') || 'mailto:').replace('mailto:', '');
+    const f = Object.fromEntries(new FormData(form));
+    const subject = `Quote request: ${f.type} – ${f.name}`;
+    const body = `Name: ${f.name}\nEmail: ${f.email}\nPhone: ${f.phone || '-'}\nProject: ${f.type}\n\n${f.message || ''}`;
+    window.location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    status.textContent = 'Opening your email app with your request. Just press send.';
   }
 });
 

@@ -78,6 +78,14 @@ The whole scene is a **pure function of scroll progress `p` (0–1)**. Every pie
 
 ## Deploying
 
+### GitHub Pages (free; this repo is set up for it)
+`.github/workflows/deploy-pages.yml` builds the site and publishes `dist/` on every push to `main` or `claude/festive-clarke-a568hk`.
+1. **One-time:** go to **Settings → Pages → Build and deployment → Source** and choose **GitHub Actions**.
+2. Push, or run the workflow manually from the **Actions** tab. The site goes live at **https://rikeldondreu.github.io/Komuna/**.
+3. Optional custom domain: Settings → Pages → Custom domain. Then add the DNS records GitHub shows you.
+
+GitHub Pages is static, so `quote.php` can't run there. The form falls back to opening the visitor's email app with the request prefilled. For true in-page submissions on Pages, point the form's `action` at a form service such as Formspree or Basin.
+
 ### A) Hostinger: plain upload (simplest, fastest)
 1. `npm run build`
 2. Upload the **contents** of `dist/` to `public_html/`, or to a sub-folder such as `public_html/experience/`. All paths are relative, so either works.
